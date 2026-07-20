@@ -235,21 +235,7 @@ The attempt will automatically be logged in the dashboard.
 
 ---
 
-# 📸 Screenshots
 
-Add screenshots here:
-
-- Login Page
-- Register Page
-- Dashboard
-- Users Page
-- Attack Logs
-- Analytics
-- Settings
-- SQL Injection Detection
-- SQLite Database
-
----
 
 # 🔒 Security Features
 
